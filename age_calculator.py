@@ -1,4 +1,3 @@
-
 import streamlit as st
 from datetime import date
 import calendar
@@ -15,7 +14,6 @@ st.divider()
 
 today = date.today()
 
-# Date of Birth
 birth_date = st.date_input(
     "📅 Select your Date of Birth",
     value=date(2006, 8, 15),
@@ -24,7 +22,6 @@ birth_date = st.date_input(
     format="DD-MM-YYYY"
 )
 
-# Optional calculation date
 use_custom_date = st.checkbox(
     "Calculate age up to a specific date (optional)"
 )
